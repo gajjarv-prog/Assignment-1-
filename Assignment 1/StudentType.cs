@@ -1,6 +1,7 @@
-﻿enum StudentType
+﻿// Defines an enumerated type for Student Type 
+public enum StudentType
 {
-	Unknown,
-	PartTime,
-	FullTime
+	Unknown,   // Default outcome if no type is specified
+	PartTime,  // If student is part-time
+	FullTime   // If student is full-time
 }
